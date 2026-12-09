@@ -1,0 +1,1 @@
+# avero-chair-catalogue-v2
